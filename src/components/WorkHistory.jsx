@@ -27,7 +27,7 @@ const companies = [
     logoStyle: { width: 170, maxWidth: '100%', height: 'auto', maxHeight: 36 },
     role: 'Account Executive, Mid-Market (Jun 2021 to Feb 2023)',
     takeaway:
-      'Worked with agency principals and operations leaders on agency management software replacements. Led discovery, stakeholder mapping, and business-case development throughout the sales process.',
+      '105% attainment against an $800K annual quota, ranking top 3 on a team of 8. Closed 18 net-new AMS replacement deals through discovery, stakeholder mapping, and ROI business cases with agency principals and operations leaders. Maintained 3.5× pipeline coverage across 4–6 month sales cycles.',
   },
   {
     name: 'EZLynx',
@@ -36,7 +36,7 @@ const companies = [
     logoStyle: { width: 140, objectFit: 'cover', mixBlendMode: 'lighten' },
     role: 'BDR to SMB AE (Nov 2017 to Jun 2021)',
     takeaway:
-      'Started in outbound prospecting as a BDR and progressed to SMB Account Executive. Built relationships with insurance agencies and guided buyers through agency management software evaluations.',
+      'Progressed from BDR to SMB AE with a $350K quota and 60–90 day sales cycles. Closed $42K and $28K AMS replacement deals; the $42K win was the SMB team’s largest full-suite replacement that year. As a BDR, generated $400K+ in qualified pipeline in one quarter, improved connect-to-meeting conversion ~25% over a two-quarter baseline, and helped lift lead-to-opportunity conversion ~20%.',
   },
 ]
 
