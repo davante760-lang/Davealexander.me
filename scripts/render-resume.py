@@ -45,7 +45,7 @@ job('Netradyne', 'January 2026 - Present', 'Enterprise Account Executive | $635K
 ])
 job('Samsara', 'February 2023 - January 2026', 'Account Executive, Mid-Market | $900K annual quota | 4-6 month sales cycle', [
     'Averaged 118% quota attainment across FY24 and FY25 against a $900K annual quota: 116% in FY24 and 120% in FY25.',
-    'Generated approximately $700K in net-new bookings annually, with the remainder of attainment from customer expansions. Estimated 8-9 net-new wins per year from bookings and an $84K average deal size.',
+    'Generated approximately $700K in net-new bookings annually, with the remainder of attainment from customer expansions. Closed about 8-9 net-new wins per year at an $84K average deal size.',
     'Built new vertical playbooks that grew average deal size to $84K through multi-product attach and executive-aligned business cases.',
     'Generated $4-5M in qualified pipeline annually through targeted outbound and executive-led discovery, with approximately 55% self-sourced.',
     'Partnered with Sales Engineering and Marketing on ROI narratives, proof points, and mutual action plans; led a $250K competitive displacement.',
@@ -55,11 +55,11 @@ parts.append(PageBreak())
 job('Applied Systems', 'June 2021 - February 2023', 'Account Executive, Mid-Market | $800K annual quota | 4-6 month sales cycle', [
     'Finished at 105% against an $800K annual quota, ranking Top 3 on a team of 8 in a year where approximately 50% of the team hit quota.',
     'Closed 18 net-new AMS replacement deals by leading discovery, stakeholder mapping, and ROI business cases across agency principals and operations leaders.',
-    'Estimated average deal size of approximately $47K, reconstructed from quota, attainment, and 18 wins; assumes matching periods and revenue coverage.',
+    'Average deal size of approximately $47K.',
     'Built and maintained 3.5x pipeline coverage through targeted prospecting into agencies running legacy AMS platforms and active renewal or contract triggers.',
 ])
 job('EZLynx', 'November 2019 - June 2021', 'Account Executive, SMB | $350K annual quota | 60-90 day sales cycle', [
-    'Averaged 101% quota attainment and closed approximately five deals per month (roughly 60 annualized). Estimated average deal size of $5.9K, reconstructed from quota, average attainment, and typical deal volume.',
+    'Averaged 101% quota attainment and closed approximately five deals per month (roughly 60 annualized). Average deal size of approximately $5.9K.',
     'Closed a $42K deal, the SMB team’s largest full-suite AMS replacement that year, through competitive evaluations and multi-location workflow analysis.',
     'Cultivated relationships across agency ownership, accounting, and operations stakeholders, navigating a buying committee to secure a $28K deal.',
     'Managed consultative sales cycles with independent agency principals, addressing operational workflows, data migration, and integration considerations.',

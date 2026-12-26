@@ -18,7 +18,7 @@ const companies = [
     logoStyle: { width: 180, maxWidth: '100%', height: 'auto' },
     role: 'Account Executive, Mid-Market (Feb 2023 to Jan 2026)',
     takeaway:
-      '118% avg attainment against a $900K quota across FY24 and FY25. Grew average deal size to $84K. Approximately $700K in net-new bookings annually, with the rest of attainment from customer expansions; roughly 8–9 net-new wins per year, estimated from bookings and average deal size. $4 to $5M in qualified pipeline annually, ~55% self-sourced. $250K competitive displacement. Earned the Q4 FY25 Above and Beyond Award for hitting a fully ramped quota after a quarter of parental leave.',
+      '118% avg attainment against a $900K quota across FY24 and FY25. Grew average deal size to $84K. Approximately $700K in net-new bookings annually, with the rest of attainment from customer expansions; roughly 8–9 net-new wins per year. $4 to $5M in qualified pipeline annually, ~55% self-sourced. $250K competitive displacement. Earned the Q4 FY25 Above and Beyond Award for hitting a fully ramped quota after a quarter of parental leave.',
   },
   {
     name: 'Applied Systems',
@@ -27,7 +27,7 @@ const companies = [
     logoStyle: { width: 170, maxWidth: '100%', height: 'auto', maxHeight: 36 },
     role: 'Account Executive, Mid-Market (Jun 2021 to Feb 2023)',
     takeaway:
-      '105% attainment against an $800K annual quota, ranking top 3 on a team of 8. Closed 18 net-new AMS replacement deals through discovery, stakeholder mapping, and ROI business cases with agency principals and operations leaders. Estimated average deal size of approximately $47K, reconstructed from quota, attainment, and 18 wins assuming the same period and revenue scope. Maintained 3.5× pipeline coverage across 4–6 month sales cycles.',
+      '105% attainment against an $800K annual quota, ranking top 3 on a team of 8. Closed 18 net-new AMS replacement deals through discovery, stakeholder mapping, and ROI business cases with agency principals and operations leaders. Average deal size of approximately $47K. Maintained 3.5× pipeline coverage across 4–6 month sales cycles.',
   },
   {
     name: 'EZLynx',
@@ -36,7 +36,7 @@ const companies = [
     logoStyle: { width: 140, objectFit: 'cover', mixBlendMode: 'lighten' },
     role: 'BDR to SMB AE (Nov 2017 to Jun 2021)',
     takeaway:
-      'Progressed from BDR to SMB AE with a $350K annual quota, 101% average attainment, and 60–90 day sales cycles. Closed about five deals monthly (roughly 60 annualized); estimated average deal size of $5.9K, reconstructed from quota, attainment, and typical volume. Closed $42K and $28K AMS replacement deals; the $42K win was the SMB team’s largest full-suite replacement that year. As a BDR, generated $400K+ in qualified pipeline in one quarter, improved connect-to-meeting conversion ~25% over a two-quarter baseline, and helped lift lead-to-opportunity conversion ~20%.',
+      'Progressed from BDR to SMB AE with a $350K annual quota, 101% average attainment, and 60–90 day sales cycles. Closed about five deals monthly (roughly 60 annualized); average deal size of approximately $5.9K. Closed $42K and $28K AMS replacement deals; the $42K win was the SMB team’s largest full-suite replacement that year. As a BDR, generated $400K+ in qualified pipeline in one quarter, improved connect-to-meeting conversion ~25% over a two-quarter baseline, and helped lift lead-to-opportunity conversion ~20%.',
   },
 ]
 
