@@ -137,7 +137,7 @@ const samsaraStories = [
     headline: 'Using a technology change to open a broader safety conversation.',
     description: 'A self-sourced win that began with an integration gap and expanded through discovery.',
     metrics: [
-      { label: 'Deal value', value: '$91K' },
+      { label: 'Annual deal value', value: '$91K' },
       { label: 'Sales cycle', value: '65', unit: 'days' },
     ],
     sections: [
@@ -186,7 +186,7 @@ const samsaraStories = [
       {
         title: 'The result',
         paragraphs: [
-          'The opportunity closed at $91K over a 65-day sales cycle.',
+          'The opportunity closed at $91K in annual deal value over a 65-day sales cycle, without a trial.',
         ],
       },
       {

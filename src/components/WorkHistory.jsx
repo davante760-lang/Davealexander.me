@@ -9,7 +9,7 @@ const companies = [
     logoStyle: { width: 180, maxWidth: 'none', height: 36, objectFit: 'cover', mixBlendMode: 'lighten' },
     role: 'Enterprise Account Executive (Jan 2026 to Present)',
     takeaway:
-      'Closed $1.16M in ARR across seven net-new wins in 2026 to date: 170% of first-year ramp quota and 91% of the full $1.27M annual quota. Averaged $165K ARR per win, including a $332K ARR competitive displacement across 657 vehicles. Built executive ROI cases and led buying teams through pilots, security reviews, procurement, and negotiations.',
+      'Closed $1.17M in credited ARR in 2026, including $1.16M from seven net-new wins plus $16,171 in expansions. Achieved 184.8% of my $635K assigned ramp quota and 92.4% of the $1.27M full annual target. Averaged $165K ARR per original win, including a $332K ARR displacement across 657 vehicles. Built executive ROI cases and led buying teams through evaluations, procurement, and negotiations.',
   },
   {
     name: 'Samsara',
@@ -18,7 +18,7 @@ const companies = [
     logoStyle: { width: 180, maxWidth: '100%', height: 'auto' },
     role: 'Account Executive, Mid-Market (Feb 2023 to Jan 2026)',
     takeaway:
-      '118% avg attainment against a $900K quota across FY24 and FY25. Grew average deal size to $84K through multi-product attach and executive-aligned business cases. $4 to $5M in qualified pipeline annually, ~55% self-sourced. $250K competitive displacement. Earned the Q4 FY25 Above and Beyond Award for hitting a fully ramped quota after a quarter of parental leave.',
+      '118% avg attainment against a $900K quota across FY24 and FY25. Grew average deal size to $84K. Approximately $700K in net-new bookings annually, with the rest of attainment from customer expansions; roughly 8–9 net-new wins per year, estimated from bookings and average deal size. $4 to $5M in qualified pipeline annually, ~55% self-sourced. $250K competitive displacement. Earned the Q4 FY25 Above and Beyond Award for hitting a fully ramped quota after a quarter of parental leave.',
   },
   {
     name: 'Applied Systems',
@@ -27,7 +27,7 @@ const companies = [
     logoStyle: { width: 170, maxWidth: '100%', height: 'auto', maxHeight: 36 },
     role: 'Account Executive, Mid-Market (Jun 2021 to Feb 2023)',
     takeaway:
-      '105% attainment against an $800K annual quota, ranking top 3 on a team of 8. Closed 18 net-new AMS replacement deals through discovery, stakeholder mapping, and ROI business cases with agency principals and operations leaders. Maintained 3.5× pipeline coverage across 4–6 month sales cycles.',
+      '105% attainment against an $800K annual quota, ranking top 3 on a team of 8. Closed 18 net-new AMS replacement deals through discovery, stakeholder mapping, and ROI business cases with agency principals and operations leaders. Estimated average deal size of approximately $47K, reconstructed from quota, attainment, and 18 wins assuming the same period and revenue scope. Maintained 3.5× pipeline coverage across 4–6 month sales cycles.',
   },
   {
     name: 'EZLynx',
@@ -36,7 +36,7 @@ const companies = [
     logoStyle: { width: 140, objectFit: 'cover', mixBlendMode: 'lighten' },
     role: 'BDR to SMB AE (Nov 2017 to Jun 2021)',
     takeaway:
-      'Progressed from BDR to SMB AE with a $350K quota and 60–90 day sales cycles. Closed $42K and $28K AMS replacement deals; the $42K win was the SMB team’s largest full-suite replacement that year. As a BDR, generated $400K+ in qualified pipeline in one quarter, improved connect-to-meeting conversion ~25% over a two-quarter baseline, and helped lift lead-to-opportunity conversion ~20%.',
+      'Progressed from BDR to SMB AE with a $350K annual quota, 101% average attainment, and 60–90 day sales cycles. Closed about five deals monthly (roughly 60 annualized); estimated average deal size of $5.9K, reconstructed from quota, attainment, and typical volume. Closed $42K and $28K AMS replacement deals; the $42K win was the SMB team’s largest full-suite replacement that year. As a BDR, generated $400K+ in qualified pipeline in one quarter, improved connect-to-meeting conversion ~25% over a two-quarter baseline, and helped lift lead-to-opportunity conversion ~20%.',
   },
 ]
 

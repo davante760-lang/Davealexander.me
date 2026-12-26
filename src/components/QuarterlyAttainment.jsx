@@ -4,7 +4,7 @@ const rows = [
   { period: 'FY23 · ramp', company: 'Samsara', quota: '$900K annual quota', quarters: ['65%', '85%', '118%', '136%'], annual: '101%' },
   { period: 'FY24', company: 'Samsara', quota: '$900K annual quota', quarters: ['100%', '108%', '122%', '134%'], annual: '116%' },
   { period: 'FY25', company: 'Samsara', quota: '$900K annual quota', quarters: ['105%', '110%', '118%', '147%'], annual: '120%' },
-  { period: '2026 · YTD', company: 'Netradyne', quota: '$1.27M annual quota', quarters: ['—', '52%', '105%', '208%'], annual: '91%', yearToDate: true },
+  { period: '2026 · full-target comparison', company: 'Netradyne', quota: '$317,500 quarterly / $1.27M annually', quarters: ['0%', '54.0%', '107.4%', '208.1%'], annual: '92.4%' },
 ]
 
 export default function QuarterlyAttainment() {
@@ -37,12 +37,10 @@ export default function QuarterlyAttainment() {
                     {row.quarters.map((value, index) => (
                       <td key={`${row.period}-${index}`} className="px-4 py-3.5 text-center text-text-secondary whitespace-nowrap">
                         {value}
-                        {row.yearToDate && index === 3 && <span className="block text-[12px] mt-1 text-text-tertiary">QTD</span>}
                       </td>
                     ))}
                     <td className="px-4 py-3.5 text-center font-semibold text-teal whitespace-nowrap">
                       {row.annual}
-                      {row.yearToDate && <span className="block text-[12px] mt-1 font-normal text-text-tertiary">YTD</span>}
                     </td>
                   </tr>
                 ))}
@@ -50,9 +48,15 @@ export default function QuarterlyAttainment() {
             </table>
           </div>
           <p className="text-[14px] text-text-tertiary leading-relaxed mt-3">
-            Netradyne: 170% of first-year ramp quota. Full-quota figures reflect seven net-new wins:
-            $317,500 per calendar quarter and $1.27M annually, rounded. QTD = quarter to date;
-            YTD = year to date against the full annual quota. — = not reported.
+            Netradyne percentages above compare all credited ARR with the fully ramped target of
+            $317,500 each quarter and $1.27M annually. My actual assigned quota was $635K:
+            no quota in Q1 or Q2, then $317,500 in each of Q3 and Q4. Annual ramp attainment was
+            184.8%; combined Q3–Q4 attainment was 157.8%. Q1/Q2 assigned-quota attainment is N/A.
+          </p>
+          <p className="text-[14px] text-text-tertiary leading-relaxed mt-2">
+            2026 credited ARR by quarter: Q1 $0; Q2 $171,574.50; Q3 $340,995; Q4 $660,749.99.
+            Total: $1,173,319.49, including $16,171 in expansions. Seven original customer wins
+            totaled $1,157,148.49, averaging approximately $165K ARR per win.
           </p>
         </FadeIn>
       </div>

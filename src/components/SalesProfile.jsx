@@ -5,7 +5,7 @@ const facts = [
   { label: 'Buying team', value: 'Operations to the executive team', detail: 'Safety and operations leaders, with executive sponsors, finance, IT, legal, and procurement involved as the decision requires.' },
   { label: 'Deal economics', value: '$165K average ARR', detail: 'Across seven documented Netradyne wins in 2026. Beverage Distributor: $331.9K ARR and $1.66M in five-year contracted value.' },
   { label: 'Sales cycle', value: '6–12 months', detail: 'Typical at Netradyne; previously 4–6 months at Samsara. Individual stories distinguish full opportunity cycles from time under my ownership.' },
-  { label: 'Revenue responsibility', value: 'New business & account growth', detail: 'Seven net-new customer wins at Netradyne. My Samsara experience includes new business and expanding accounts through additional products.' },
+  { label: 'Revenue responsibility', value: 'New business & account growth', detail: 'Seven net-new customer wins plus subsequent expansions at Netradyne. At Samsara, approximately $700K in annual net-new bookings, with the rest of attainment from expanding customer accounts.' },
   { label: 'Sources & support', value: 'Outbound, partners & inherited deals', detail: 'Approximately 55% self-sourced pipeline at Samsara. I work with sales engineering on validation and with internal teams on contracts and implementation planning.' },
 ]
 

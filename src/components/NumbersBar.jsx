@@ -4,11 +4,11 @@ import { FadeIn, SectionTitle } from './AnimatedSection'
 
 const numbers = [
   {
-    value: '$1.16M',
-    label: '2026 Net-New ARR · YTD',
-    context: 'Seven account wins at Netradyne, averaging $165K in ARR per win.',
+    value: '$1.17M',
+    label: '2026 Total Credited ARR',
+    context: 'Seven net-new wins contributed $1.16M ARR, averaging $165K per win. Subsequent expansions added $16,171.',
     prefix: '$',
-    number: 1.16,
+    number: 1.17,
     suffix: 'M',
     decimals: 2,
   },
@@ -22,11 +22,11 @@ const numbers = [
     decimals: 1,
   },
   {
-    value: '170%',
+    value: '185%',
     label: 'First-Year Ramp Attainment',
-    context: 'Netradyne, 2026 to date. Also reached 91% of the full $1.27M annual quota.',
+    context: '184.8% against my $635K assigned ramp quota in 2026; equivalent to 92.4% of the $1.27M fully ramped annual target.',
     prefix: '',
-    number: 170,
+    number: 185,
     suffix: '%',
     decimals: 0,
   },

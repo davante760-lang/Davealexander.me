@@ -92,7 +92,7 @@ export const dealCards = [
     icon: 'food',
     name: 'Food Manufacturer',
     industry: 'Food manufacturing & distribution',
-    value: '$91K',
+    value: '$91K annually',
     cycle: '65-day sales cycle',
     tag: 'Self-sourced',
   },
