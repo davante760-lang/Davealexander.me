@@ -1,5 +1,6 @@
 import { FadeIn, SectionTitle } from './AnimatedSection'
 import { motion } from 'framer-motion'
+import FamilySlideshow from './FamilySlideshow'
 
 export default function AboutDave() {
   return (
@@ -11,21 +12,13 @@ export default function AboutDave() {
 
         <div className="flex flex-col md:flex-row gap-10 md:gap-14 items-start">
           {/* Photo */}
-          <FadeIn delay={0.1}>
+          <FadeIn delay={0.1} className="w-full md:w-[280px] shrink-0">
             <motion.div
               className="w-full md:w-[280px] shrink-0"
               whileHover={{ scale: 1.02 }}
               transition={{ type: 'spring', stiffness: 200, damping: 20 }}
             >
-              <div className="relative rounded-xl overflow-hidden border border-border">
-                <img
-                  src="/family.jpg"
-                  alt="Dave Alexander with his family"
-                  className="w-full h-auto object-cover"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 rounded-xl ring-1 ring-inset ring-white/5" />
-              </div>
+              <FamilySlideshow />
               <p className="text-[12px] tracking-[0.12em] uppercase text-text-tertiary mt-3 text-center">
                 Dallas, TX
               </p>
