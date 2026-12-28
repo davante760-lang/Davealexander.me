@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useInView, useReducedMotion } from 'framer-motion'
 
 const photos = [
-  { src: '/family-boat-portrait.jpg', alt: 'Dave enjoying a boat ride with family' },
+  { src: '/family-boat-portrait.jpg?v=20261227', alt: 'Dave enjoying a boat ride with family' },
   { src: '/family-boat-group.jpg', alt: 'Dave and his family together on a boat' },
   { src: '/family.jpg', alt: 'Dave Alexander with his family', position: 'center top' },
 ]
